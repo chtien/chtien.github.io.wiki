@@ -2,7 +2,7 @@
 
 
 
-*Install VNC server:
+* Install VNC server:
 
        `Sudo apt-get install tightvncserver`
 
