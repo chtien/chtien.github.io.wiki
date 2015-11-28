@@ -16,7 +16,7 @@
 
         `Type password:`
 
-        `Verify password:`
+      `  Verify password:`
 
 * On Window launch [VNC-viewer](https://www.realvnc.com/download/viewer/) to remote Raspberry Pi
 
