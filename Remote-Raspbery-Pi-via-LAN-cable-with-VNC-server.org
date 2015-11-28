@@ -2,11 +2,11 @@
 
 
 
-1. Install VNC server:
+1. 1. Install VNC server:
 
 `Sudo apt-get install tightvncserver`
 
-2. Install  xrdb
+1. 2. Install  xrdb
 
 `Sudo apt-get install xrdp`
 
