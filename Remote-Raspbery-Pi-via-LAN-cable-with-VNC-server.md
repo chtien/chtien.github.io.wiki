@@ -2,7 +2,7 @@
 
 
 
-* **Install VNC server:**
+* **On Pi terminal: Install VNC server:**
 
        `Sudo apt-get install tightvncserver`
 
@@ -18,7 +18,7 @@
 
       `  Verify password:`
 
-* **On Window launch [VNC-viewer](https://www.realvnc.com/download/viewer/) to remote Raspberry Pi**
+* **On Window: launch [VNC-viewer](https://www.realvnc.com/download/viewer/) to remote Raspberry Pi**
 
         Check Rasp Pi IP: `ifconfig`
 
