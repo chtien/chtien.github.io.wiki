@@ -21,3 +21,5 @@
 * **On Window launch [VNC-viewer](https://www.realvnc.com/download/viewer/) to remote Raspberry Pi**
 
         Check Rasp Pi IP: `ifconfig`
+
+![VNC viewer](https://s-media-cache-ak0.pinimg.com/originals/cd/67/b6/cd67b66a751adfb487247a0419c86fc1.png)
