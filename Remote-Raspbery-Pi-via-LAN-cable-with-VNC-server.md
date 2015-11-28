@@ -14,7 +14,7 @@
 
        `vncserver :1`
 
-        `Type password:`
+`        Type password:`
 
       `  Verify password:`
 
