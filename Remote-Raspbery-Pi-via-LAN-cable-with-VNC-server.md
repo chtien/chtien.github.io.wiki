@@ -6,11 +6,11 @@
 
        `Sudo apt-get install tightvncserver`
 
-*Install  xrdb
+* Install  xrdb
 
        `Sudo apt-get install xrdp`
 
-*Create server on terminal
+* Create server on terminal
 
        `vncserver :1`
 
@@ -18,6 +18,6 @@
 
         `Verify password:`
 
-*On Window launch [VNC-viewer](https://www.realvnc.com/download/viewer/) to remote Raspberry Pi
+* On Window launch [VNC-viewer](https://www.realvnc.com/download/viewer/) to remote Raspberry Pi
 
         Check Rasp Pi IP: `ifconfig`
