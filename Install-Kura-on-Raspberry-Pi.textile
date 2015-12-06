@@ -7,14 +7,17 @@ Boot the Raspberry Pi with the latest Raspbian image.
 Eclipse Kura requires Oracle Java VM or Open JDK to be installed on the target device. Verify that Java 7 or above is installed with:
 
 bc. java –version
+
 If not, install it with:
 
 bc. sudo apt-get install java
+
 Connect to the platform shell (ssh).
 
 Download the Kura package with:
 
 bc. wget https://s3.amazonaws.com/kura_downloads/raspbian/release/kura__raspberry-pi_armv6.deb
+
 Install Kura with: 
 
 bc. sudo apt-get update
@@ -22,8 +25,10 @@ bc. sudo apt-get update
 bc. sudo dpkg -i kura__raspberry-pi_armv6.deb
 
 bc. sudo apt-get install -f
+
 Reboot the Raspberry Pi with:
 
 bc. sudo reboot
+
 Kura starts on the target platform after reboot.
 
