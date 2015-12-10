@@ -1,3 +1,5 @@
 Tien Cao-hoang
-Website: "http://chtien.xyz":http://chtien.xyz
+Blog:"chtien18.tumblr.com":http://chtien18.tumblr.com
+Website (personal): "http://chtien.xyz":http://chtien.xyz
+Project Site: "agrinode.herokuapp.com":http://agrinode.herokuapp.com
 Email: "chtien18@gmail.com":mailto:chtien18@gmail.com
