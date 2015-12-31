@@ -1,4 +1,3 @@
-h1. Target Platform Installation
 
 To install Kura with its dependencies on the Raspberry Pi, perform the following steps:
 
