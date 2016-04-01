@@ -1,0 +1,1 @@
+http://www.andrewgertig.com/2013/05/set-up-wordpress-on-heroku
